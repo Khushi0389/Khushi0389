@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="254" viewBox="0 0 720 254" role="img" aria-label="Quote: Small, steady commits turn hard problems into simple tools.">
+<defs><linearGradient id="q" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF7A59"/><stop offset=".5" stop-color="#3D5AFE"/><stop offset="1" stop-color="#14B8A6"/></linearGradient></defs>
+<rect x="1" y="1" width="718" height="252" rx="22" fill="#F6F7FF" stroke="#E2E5F5"/>
+<rect x="1" y="1" width="10" height="252" rx="5" fill="url(#q)"/>
+<text x="34" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="150" fill="#3D5AFE" opacity=".16">“</text>
+<text x="360" y="96" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="38" font-weight="650" fill="#1F2433">Small, steady commits turn hard</text><text x="360" y="148" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="38" font-weight="650" fill="#1F2433">problems into simple tools.</text>
+<rect x="320" y="182" width="80" height="5" rx="2.5" fill="url(#q)"/>
+<text x="360" y="222" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#5C6378">— Khushi Gupta</text>
+</svg>
