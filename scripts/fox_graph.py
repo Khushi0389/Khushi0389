@@ -21,7 +21,7 @@ LEVEL = {"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2, "THIRD_QUARTILE":
 
 CELL, GAP = 11, 3
 STEP = CELL + GAP
-TOP = 34            # lane above the grid where the fox walks
+TOP = 40            # lane above the grid where the fox walks
 LEFT = 8
 PER_COL = 0.16      # seconds the fox takes per week column
 HOLD = 3.0          # seconds the full graph stays visible
@@ -56,8 +56,8 @@ FOX = """<g id="fox">
   <path d="M12 20 C8 20 4 17 3 14 C6 15 9 13 12 11 C15 13 18 15 21 14 C20 17 16 20 12 20 Z" fill="#FFF4EC"/>
   <circle cx="8" cy="10" r="1.8" fill="#1F2433"/><circle cx="16" cy="10" r="1.8" fill="#1F2433"/>
   <ellipse cx="12" cy="15" rx="1.6" ry="1.1" fill="#1F2433"/>
-  <path d="M26 16 C34 15 36 8 33 3 C32 8 29 11 25 12 Z" fill="#FF7A59"/>
-  <path d="M33 3 C35 6 35 8 34 10 C33 8 32.5 6 33 3 Z" fill="#FFF4EC"/>
+  <path d="M-2 16 C-10 15 -12 8 -9 3 C-8 8 -5 11 -1 12 Z" fill="#FF7A59"/>
+  <path d="M-9 3 C-11 6 -11 8 -10 10 C-9 8 -8.5 6 -9 3 Z" fill="#FFF4EC"/>
 </g>"""
 
 
@@ -84,20 +84,20 @@ def render(weeks, total, mode):
 .c{{opacity:0;animation:reveal {cycle:.2f}s linear infinite}}
 @keyframes reveal{{0%{{opacity:0}}1.5%{{opacity:1}}{p(cycle - FADE - 0.6)}{{opacity:1}}{p(cycle - 0.6)}{{opacity:0}}100%{{opacity:0}}}}
 #walker{{animation:walk {cycle:.2f}s linear infinite}}
-@keyframes walk{{0%{{transform:translate({LEFT - 30}px,4px);opacity:1}}
+@keyframes walk{{0%{{transform:translate({LEFT - 40}px,4px);opacity:1}}
  {p(walk)}{{transform:translate({LEFT + ncol * STEP - 4}px,4px);opacity:1}}
  {p(walk + 0.4)}{{transform:translate({LEFT + ncol * STEP + 10}px,4px);opacity:0}}
- 100%{{transform:translate({LEFT - 30}px,4px);opacity:0}}}}
+ 100%{{transform:translate({LEFT - 40}px,4px);opacity:0}}}}
 #bob{{animation:bob .32s ease-in-out infinite alternate}}
 @keyframes bob{{from{{transform:translateY(0)}}to{{transform:translateY(-2.5px)}}}}
 @media (prefers-reduced-motion:reduce){{.c{{animation:none;opacity:1}}#walker{{animation:none;transform:translate({LEFT + ncol * STEP - 40}px,4px)}}#bob{{animation:none}}}}
 """
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="A fox walking across {total} contributions in the last year">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="A fox walking across my contribution graph: {total} contribution{'' if total == 1 else 's'} in the last year">
 <style>{css}</style>
 {''.join(cells)}
 {''.join(overlays)}
-<g id="walker"><g id="bob">{FOX}</g></g>
-<text x="{LEFT}" y="{height - 4}" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" fill="{t['text']}">{total} contributions in the last year</text>
+<g id="walker"><g id="bob"><g transform="scale(1.3)">{FOX}</g></g></g>
+<text x="{LEFT}" y="{height - 4}" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" fill="{t['text']}">{total} contribution{'' if total == 1 else 's'} in the last year</text>
 </svg>"""
 
 
