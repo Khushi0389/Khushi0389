@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="240" viewBox="0 0 440 240" role="img" aria-label="SkillMatch.AI: Scores your resume against a job description using NLP skill matching.">
+<rect x="1" y="1" width="438" height="238" rx="20" fill="#161B2E" stroke="#2A3150"/>
+<g font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <rect x="30" y="30" width="44" height="44" rx="12" fill="#1C2143"/>
+  <path d="M41 43 h22 v18 h-22 z M46 49 h12 M46 55 h8" fill="none" stroke="#3D5AFE" stroke-width="2.6" stroke-linecap="round"/>
+  <text x="88" y="63" font-size="31" font-weight="800" fill="#E6EDF3">SkillMatch.AI</text>
+  <text x="410" y="60" text-anchor="end" font-size="26" fill="#3D5AFE">↗</text>
+  <text x="30" y="112" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="700" fill="#3D5AFE">NLP · FastAPI · Streamlit</text>
+  <text x="30" y="160" font-size="23" fill="#9AA3B8">Scores your resume against a job</text><text x="30" y="192" font-size="23" fill="#9AA3B8">description using NLP skill matching.</text>
+</g>
+</svg>
