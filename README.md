@@ -50,14 +50,15 @@ Senior Engineer in Bengaluru building **custom EDA tools and software** that mak
 
 ### GitHub activity
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Khushi0389/Khushi0389/output/fox-graph-dark.svg">
+  <img src="https://raw.githubusercontent.com/Khushi0389/Khushi0389/output/fox-graph-light.svg" width="100%" alt="A fox walking across my GitHub contribution graph">
+</picture>
+
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/fox-dark.svg">
-    <img src="./assets/fox-light.svg" width="18%" alt="Fox mascot with a scarf and travel backpack">
-  </picture>
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Khushi0389&hide_border=true&card_height=170&background=0D1117&stroke=2A3150&ring=3D5AFE&fire=FF7A59&currStreakNum=E6EDF3&sideNums=3D5AFE&currStreakLabel=FF7A59&sideLabels=9AA3B8&dates=9AA3B8">
-    <img src="https://streak-stats.demolab.com?user=Khushi0389&hide_border=true&card_height=170&background=FFFFFF&stroke=E2E5F5&ring=3D5AFE&fire=FF7A59&currStreakNum=1F2433&sideNums=3D5AFE&currStreakLabel=FF7A59&sideLabels=5C6378&dates=5C6378" width="78%" alt="GitHub contribution streak for Khushi0389">
+    <img src="https://streak-stats.demolab.com?user=Khushi0389&hide_border=true&card_height=170&background=FFFFFF&stroke=E2E5F5&ring=3D5AFE&fire=FF7A59&currStreakNum=1F2433&sideNums=3D5AFE&currStreakLabel=FF7A59&sideLabels=5C6378&dates=5C6378" width="80%" alt="GitHub contribution streak for Khushi0389">
   </picture>
 </p>
 
@@ -74,7 +75,7 @@ Senior Engineer in Bengaluru building **custom EDA tools and software** that mak
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-dark.svg">
-  <img src="./assets/quote-light.svg" width="100%" alt="Small, steady commits turn hard problems into simple tools. — Khushi Gupta">
+  <img src="./assets/quote-light.svg" width="100%" alt="Small, steady commits turn hard problems into simple tools.">
 </picture>
 
 ### Connect

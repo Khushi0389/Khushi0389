@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-label="Khushi Gupta — Senior Engineer · Custom EDA Tools &amp; Software">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130" role="img" aria-label="Khushi Gupta — Senior Engineer · Custom EDA Tools &amp; Software">
 <defs>
   <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
   <linearGradient id="w" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF7A59"/><stop offset=".55" stop-color="#3D5AFE"/><stop offset="1" stop-color="#14B8A6"/></linearGradient>
-  <clipPath id="c"><rect width="900" height="200" rx="18"/></clipPath>
+  <clipPath id="c"><rect width="900" height="130" rx="14"/></clipPath>
 </defs>
 <g clip-path="url(#c)">
-<rect width="900" height="200" fill="url(#g)"/>
-<g transform="translate(0,-14) scale(1)"><g transform="translate(885,40) scale(-1,1)" fill="none" stroke="#C7CEFF" stroke-width="2" opacity="0.8">
+<rect width="900" height="130" fill="url(#g)"/>
+<g transform="translate(560,8) scale(.85)"><g transform="translate(380,0) scale(-1,1)" fill="none" stroke="#C7CEFF" stroke-width="2" opacity="0.8">
   <path d="M0 0 H60 L80 20 H140"/><path d="M0 30 H40 L60 50 H120 L135 65 H170"/>
   <path d="M0 60 H30 L50 80 H90"/><path d="M0 95 H70 L90 115 H150"/>
   <circle cx="140" cy="20" r="5" fill="#FFFFFF"/><circle cx="170" cy="65" r="5" fill="#FFFFFF"/>
@@ -15,12 +15,10 @@
   <rect x="192" y="47" width="32" height="32" rx="4" fill="#C7CEFF" stroke="none" opacity=".6"/>
 </g></g>
 <g font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">
-  <text x="44" y="86" font-size="54" font-weight="800" fill="#1F2433">Khushi Gupta</text>
-  <text x="46" y="124" font-size="24" font-weight="500" fill="#5C6378">Senior Engineer · Custom EDA Tools &amp; Software</text>
-  <circle cx="52" cy="152" r="5" fill="#FF7A59"/>
-  <text x="66" y="158" font-size="18" fill="#5C6378">Bengaluru, India</text>
+  <text x="36" y="58" font-size="38" font-weight="700" fill="#1F2433">Khushi Gupta</text>
+  <text x="37" y="88" font-size="18" font-weight="500" fill="#5C6378">Senior Engineer · Custom EDA Tools &amp; Software<tspan fill="#FF7A59">  ·  </tspan>Bengaluru, India</text>
 </g>
-<rect y="192" width="900" height="8" fill="url(#w)"/>
+<rect y="124" width="900" height="6" fill="url(#w)"/>
 </g>
-<rect x=".5" y=".5" width="899" height="199" rx="18" fill="none" stroke="#E2E5F5"/>
+<rect x=".5" y=".5" width="899" height="129" rx="14" fill="none" stroke="#E2E5F5"/>
 </svg>
