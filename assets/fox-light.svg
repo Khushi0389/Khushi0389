@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260" role="img" aria-label="A cute fox with a scarf and travel backpack sitting on a microchip">
+<circle cx="130" cy="130" r="122" fill="#EEF0FF"/>
+<g fill="#14B8A6"><path d="M206 52 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 Z"/><circle cx="48" cy="74" r="4"/><circle cx="222" cy="150" r="3"/></g>
+<!-- chip perch -->
+<g fill="#5C6378" opacity=".6">
+  <rect x="80" y="216" width="6" height="12" rx="2"/><rect x="100" y="216" width="6" height="12" rx="2"/><rect x="120" y="216" width="6" height="12" rx="2"/>
+  <rect x="140" y="216" width="6" height="12" rx="2"/><rect x="160" y="216" width="6" height="12" rx="2"/><rect x="180" y="216" width="6" height="12" rx="2"/>
+</g>
+<rect x="68" y="198" width="128" height="22" rx="6" fill="#3D5AFE"/>
+<circle cx="82" cy="209" r="3" fill="#FFFFFF" opacity=".8"/>
+<!-- tail -->
+<path d="M168 190 C 214 186, 226 140, 206 112 C 200 140, 186 160, 160 170 Z" fill="#FF7A59"/>
+<path d="M206 112 C 214 124, 214 136, 210 146 C 204 138, 202 126, 206 112 Z" fill="#FFF4EC"/>
+<!-- backpack -->
+<rect x="150" y="128" width="34" height="44" rx="10" fill="#14B8A6"/>
+<rect x="156" y="142" width="22" height="12" rx="4" fill="#0F766E" opacity=".35"/>
+<!-- body -->
+<path d="M92 200 C 84 160, 100 128, 130 126 C 160 128, 176 160, 168 200 Z" fill="#FF7A59"/>
+<path d="M112 200 C 108 170, 118 150, 130 148 C 142 150, 152 170, 148 200 Z" fill="#FFF4EC"/>
+<!-- scarf -->
+<path d="M96 128 Q130 146 164 128 L162 142 Q130 160 98 142 Z" fill="#3D5AFE"/>
+<path d="M140 146 L150 176 L136 174 Z" fill="#3D5AFE"/>
+<path d="M104 136 l6 -6 M120 142 l6 -6 M136 142 l6 -6 M152 136 l6 -6" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<!-- paws -->
+<ellipse cx="114" cy="200" rx="12" ry="7" fill="#E85D3F"/><ellipse cx="146" cy="200" rx="12" ry="7" fill="#E85D3F"/>
+<!-- ears -->
+<path d="M76 92 L70 34 L118 66 Z" fill="#FF7A59"/><path d="M184 92 L190 34 L142 66 Z" fill="#FF7A59"/>
+<path d="M82 80 L79 48 L106 66 Z" fill="#3B2A2A"/><path d="M178 80 L181 48 L154 66 Z" fill="#3B2A2A"/>
+<!-- head -->
+<path d="M66 92 C 66 60, 98 50, 130 50 C 162 50, 194 60, 194 92 C 194 112, 168 132, 130 134 C 92 132, 66 112, 66 92 Z" fill="#FF7A59"/>
+<path d="M130 134 C 108 132, 86 120, 78 104 C 96 110, 114 104, 130 92 C 146 104, 164 110, 182 104 C 174 120, 152 132, 130 134 Z" fill="#FFF4EC"/>
+<!-- eyes -->
+<ellipse cx="106" cy="92" rx="9" ry="11" fill="#1F2433"/><ellipse cx="154" cy="92" rx="9" ry="11" fill="#1F2433"/>
+<circle cx="109" cy="88" r="3.5" fill="#FFFFFF"/><circle cx="157" cy="88" r="3.5" fill="#FFFFFF"/>
+<!-- nose + smile -->
+<ellipse cx="130" cy="112" rx="7" ry="5" fill="#1F2433"/>
+<path d="M122 120 q8 7 16 0" fill="none" stroke="#1F2433" stroke-width="2.5" stroke-linecap="round"/>
+<ellipse cx="92" cy="110" rx="8" ry="5" fill="#FF8FB1" opacity=".7"/><ellipse cx="168" cy="110" rx="8" ry="5" fill="#FF8FB1" opacity=".7"/>
+</svg>
